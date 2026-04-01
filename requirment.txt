@@ -1,0 +1,5 @@
+tkinter module 
+matplotlib>=3.7
+
+
+thankYou so much!!!!!!!
